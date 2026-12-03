@@ -51,3 +51,56 @@ svg=f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="{vb}" role="img" aria-l
 </svg>'''
 open('/home/user/-/logo/logo.svg','w').write(svg)
 print(total)
+
+# ---------- festival edition: "פסטיבל" above, tagline below ----------
+import uharfbuzz as hb
+from fontTools.ttLib import TTFont
+from fontTools.pens.svgPathPen import SVGPathPen
+from fontTools.pens.transformPen import TransformPen
+
+F = {
+ 'pe':  (70, [("M2 0 H50 Q70 0 70 20 V80 Q70 100 50 100 H2",)]+[("M2 0 V40 H26",)]),
+ 'sam': (70, [("M18 0 H52 Q70 0 70 20 V62 Q70 100 35 100 Q0 100 0 62 V20 Q0 0 18 0 Z",)]),
+ 'tet': (70, [("M2 0 V68 Q2 100 34 100 H38 Q70 100 70 68 V22 Q70 0 50 0 Q36 0 36 18 V42",)]),
+ 'yod': (18, [("M0 0 H18 V42",)]),
+ 'bet': (66, [("M2 0 H46 Q66 0 66 20 V100",),("M-2 100 H76",)]),
+ 'lam': (64, [("M-2 -40 Q10 -46 10 -30 V30 H44 Q64 30 60 52 L44 100",)]),
+}
+forder=['pe','sam','tet','yod','bet','lam']; fgap=40
+ftot=sum(F[k][0] for k in forder)+fgap*(len(forder)-1)
+fx=ftot; fpaths=[]
+for k in forder:
+    w,ps=F[k]; fx-=w
+    for (d,) in ps: fpaths.append(shift(d,fx))
+    fx-=fgap
+fs=0.44; fw=ftot*fs
+fox=(total-fw)/2; foy=-215
+fest=f'<g transform="translate({fox:.1f} {foy}) scale({fs})" fill="none" stroke="url(#fest)" stroke-width="{SW*1.25:.1f}" stroke-linecap="round" stroke-linejoin="round">'+''.join(f'<path d="{d}"/>' for d in fpaths)+'</g>'
+# flanking strokes
+fm=foy+50*fs
+flank=(f'<path d="M{fox-30:.1f} {fm:.1f} H{fox-110:.1f}" stroke="#7A2FF0" stroke-width="6" stroke-linecap="round"/>'
+       f'<path d="M{fox+fw+30:.1f} {fm:.1f} H{fox+fw+110:.1f}" stroke="#FF7A1A" stroke-width="6" stroke-linecap="round"/>')
+
+def shape(text, fontfile, size, track=0):
+    blob=hb.Blob.from_file_path(fontfile); face=hb.Face(blob); font=hb.Font(face)
+    buf=hb.Buffer(); buf.add_str(text); buf.guess_segment_properties()
+    hb.shape(font,buf,{})
+    tt=TTFont(fontfile); gs=tt.getGlyphSet(); upm=tt['head'].unitsPerEm; names=tt.getGlyphOrder()
+    sc=size/upm; x=0; ds=[]
+    for info,pos in zip(buf.glyph_infos,buf.glyph_positions):
+        pen=SVGPathPen(gs); tp=TransformPen(pen,(sc,0,0,-sc,x+pos.x_offset*sc,0))
+        gs[names[info.codepoint]].draw(tp); ds.append(pen.getCommands())
+        x+=pos.x_advance*sc+track
+    return ''.join(ds), x-track
+TAG='אמנות קהילתית מקומית'
+td,tw=shape(TAG,'rubik500.ttf',40,4.5)
+tag=f'<path transform="translate({(total-tw)/2:.1f} 262)" d="{td}" fill="#4A1E8C"/>'
+top=foy-30; bottom=290
+W=total+2*pad+120; H=bottom-top+2*pad
+vb=f"{-pad-60} {top-pad} {W} {H}"
+svg2=svg.split('<rect')[0].replace(svg.split('viewBox="')[1].split('"')[0],vb).replace('aria-label="הכול קורה / קול קורא"','aria-label="פסטיבל הכול קורה / קול קורא — אמנות קהילתית מקומית"')
+svg2=svg2.replace('</defs>',f'<linearGradient id="fest" gradientUnits="userSpaceOnUse" x1="{ftot}" y1="0" x2="0" y2="0"><stop offset="0" stop-color="#FF7A1A"/><stop offset="1" stop-color="#7A2FF0"/></linearGradient></defs>')
+body='<rect'+svg.split('<rect',1)[1]
+body=re.sub(r'<rect[^>]*/>',f'<rect x="{-pad-60}" y="{top-pad}" width="{W}" height="{H}" fill="#fff"/>',body,count=1)
+body=body.replace('</svg>',fest+flank+tag+'</svg>')
+open('/home/user/-/logo/logo-festival.svg','w').write(svg2+body)
