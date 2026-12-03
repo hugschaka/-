@@ -75,7 +75,7 @@ for k in forder:
     for (d,) in ps: fpaths.append(shift(d,fx))
     fx-=fgap
 fs=0.44; fw=ftot*fs
-fox=(total-fw)/2; foy=-165
+fox=(total-fw)/2; foy=-140
 fest=f'<g transform="translate({fox:.1f} {foy}) scale({fs})" fill="none" stroke="url(#fest)" stroke-width="{SW*1.25:.1f}" stroke-linecap="round" stroke-linejoin="round">'+''.join(f'<path d="{d}"/>' for d in fpaths)+'</g>'
 # flanking strokes
 fm=foy+50*fs
