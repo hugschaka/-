@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-100 -126 802 368" role="img" aria-label="הכול קורה / קול קורא">
+<defs>
+<linearGradient id="orange" gradientUnits="userSpaceOnUse" x1="0" y1="-60" x2="0" y2="110"><stop offset="0" stop-color="#FFA23A"/><stop offset="1" stop-color="#FF5E1A"/></linearGradient>
+<linearGradient id="purple" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="0" y2="150"><stop offset="0" stop-color="#9B4DFF"/><stop offset="1" stop-color="#5B1FC9"/></linearGradient>
+<linearGradient id="shared" gradientUnits="userSpaceOnUse" x1="622" y1="0" x2="0" y2="0"><stop offset="0" stop-color="#FF6A1F"/><stop offset="0.5" stop-color="#C2369E"/><stop offset="1" stop-color="#7A2FF0"/></linearGradient>
+<linearGradient id="swash" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="622" y2="0"><stop offset="0" stop-color="#7A2FF0"/><stop offset="1" stop-color="#FF7A1A"/></linearGradient>
+</defs>
+<rect x="-100" y="-126" width="802" height="368" fill="#fff"/>
+<g fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path d="M10 100 C-30 102 -36 182 40 182 L552 182 C602 182 656 170 652 120" stroke="url(#swash)" stroke-width="9" />
+<path d="M 554 0 H 604 Q 622 0 622 18 V 100" stroke="url(#orange)" stroke-width="19"/>
+<path d="M 560 44 V 100" stroke="url(#orange)" stroke-width="19"/>
+<path d="M 532 60 V 80 Q 532 100 512 100 H 438" stroke="url(#orange)" stroke-width="19"/>
+<path d="M 464 0 H 512 Q 532 0 532 20 V 80" stroke="url(#shared)" stroke-width="19"/>
+<path d="M 474 44 V 150" stroke="url(#purple)" stroke-width="19"/>
+<path d="M 422 0 Q 438 -2 438 14 V 100" stroke="url(#shared)" stroke-width="19"/>
+<path d="M 332 -58 Q 344 -66 344 -48 V 30 H 384 Q 404 30 400 52 L 382 100" stroke="url(#shared)" stroke-width="19"/>
+<path d="M 232 0 H 280 Q 300 0 300 20 V 100" stroke="url(#shared)" stroke-width="19"/>
+<path d="M 242 44 V 150" stroke="url(#purple)" stroke-width="19"/>
+<path d="M 186 0 Q 202 -2 202 14 V 100" stroke="url(#shared)" stroke-width="19"/>
+<path d="M 108 0 H 150 Q 170 0 170 20 V 100" stroke="url(#shared)" stroke-width="19"/>
+<path d="M 8 0 H 66 Q 84 0 84 18 V 100" stroke="url(#orange)" stroke-width="19"/>
+<path d="M 10 44 V 100" stroke="url(#shared)" stroke-width="19"/>
+<path d="M 8 0 L 84 100" stroke="url(#purple)" stroke-width="19"/>
+</g>
+</svg>
