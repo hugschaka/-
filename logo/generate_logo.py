@@ -75,7 +75,7 @@ for k in forder:
     for (d,) in ps: fpaths.append(shift(d,fx))
     fx-=fgap
 fs=0.44; fw=ftot*fs
-fox=(total-fw)/2; foy=-215
+fox=(total-fw)/2; foy=-165
 fest=f'<g transform="translate({fox:.1f} {foy}) scale({fs})" fill="none" stroke="url(#fest)" stroke-width="{SW*1.25:.1f}" stroke-linecap="round" stroke-linejoin="round">'+''.join(f'<path d="{d}"/>' for d in fpaths)+'</g>'
 # flanking strokes
 fm=foy+50*fs
@@ -103,5 +103,5 @@ svg2=svg.split('<rect')[0].replace(svg.split('viewBox="')[1].split('"')[0],vb).r
 svg2=svg2.replace('</defs>',f'<linearGradient id="fest" gradientUnits="userSpaceOnUse" x1="{ftot}" y1="0" x2="0" y2="0"><stop offset="0" stop-color="#FF7A1A"/><stop offset="1" stop-color="#7A2FF0"/></linearGradient></defs>')
 body='<rect'+svg.split('<rect',1)[1]
 body=re.sub(r'<rect[^>]*/>',f'<rect x="{-pad-60}" y="{top-pad}" width="{W}" height="{H}" fill="#fff"/>',body,count=1)
-body=body.replace('</svg>',fest+flank+tag+'</svg>')
+body=body.replace('</svg>',fest+tag+'</svg>')
 open('/home/user/-/logo/logo-festival.svg','w').write(svg2+body)
