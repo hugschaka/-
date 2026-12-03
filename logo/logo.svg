@@ -19,8 +19,9 @@
 <path d="M 242 44 V 150" stroke="url(#purple)" stroke-width="19"/>
 <path d="M 186 0 Q 202 -2 202 14 V 100" stroke="url(#shared)" stroke-width="19"/>
 <path d="M 108 0 H 150 Q 170 0 170 20 V 100" stroke="url(#shared)" stroke-width="19"/>
+<path d="M 36 36 L 56 -20" stroke="url(#purple)" stroke-width="19"/>
 <path d="M 8 0 H 66 Q 84 0 84 18 V 100" stroke="url(#orange)" stroke-width="19"/>
-<path d="M 10 44 V 100" stroke="url(#shared)" stroke-width="19"/>
-<path d="M 8 0 L 84 100" stroke="url(#purple)" stroke-width="19"/>
+<path d="M 10 100 V 62 Q 10 48 26 46" stroke="url(#shared)" stroke-width="19"/>
+<path d="M -2 -13 L 93 112" stroke="url(#purple)" stroke-width="19"/>
 </g>
 </svg>
