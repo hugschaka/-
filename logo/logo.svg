@@ -1,26 +1,26 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="-100 -126 853 368" role="img" aria-label="הכול קורה / קול קורא">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-100 -126 854 368" role="img" aria-label="הכול קורה / קול קורא">
 <defs>
 <linearGradient id="orange" gradientUnits="userSpaceOnUse" x1="0" y1="-60" x2="0" y2="110"><stop offset="0" stop-color="#FFA23A"/><stop offset="1" stop-color="#FF5E1A"/></linearGradient>
 <linearGradient id="purple" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="0" y2="150"><stop offset="0" stop-color="#9B4DFF"/><stop offset="1" stop-color="#5B1FC9"/></linearGradient>
-<linearGradient id="shared" gradientUnits="userSpaceOnUse" x1="673" y1="0" x2="0" y2="0"><stop offset="0" stop-color="#FF6A1F"/><stop offset="0.5" stop-color="#C2369E"/><stop offset="1" stop-color="#7A2FF0"/></linearGradient>
-<linearGradient id="swash" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="673" y2="0"><stop offset="0" stop-color="#7A2FF0"/><stop offset="1" stop-color="#FF7A1A"/></linearGradient>
+<linearGradient id="shared" gradientUnits="userSpaceOnUse" x1="674" y1="0" x2="0" y2="0"><stop offset="0" stop-color="#FF6A1F"/><stop offset="0.5" stop-color="#C2369E"/><stop offset="1" stop-color="#7A2FF0"/></linearGradient>
+<linearGradient id="swash" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="674" y2="0"><stop offset="0" stop-color="#7A2FF0"/><stop offset="1" stop-color="#FF7A1A"/></linearGradient>
 </defs>
-<rect x="-100" y="-126" width="853" height="368" fill="#fff"/>
+<rect x="-100" y="-126" width="854" height="368" fill="#fff"/>
 <g fill="none" stroke-linecap="round" stroke-linejoin="round">
-<path d="M65 100 C25 102 19 182 95 182 L603 182 C653 182 707 170 703 120" stroke="url(#swash)" stroke-width="9" />
-<path d="M 605 0 H 655 Q 673 0 673 18 V 100" stroke="url(#orange)" stroke-width="19"/>
-<path d="M 611 44 V 100" stroke="url(#orange)" stroke-width="19"/>
-<path d="M 583 60 V 80 Q 583 100 563 100 H 489" stroke="url(#orange)" stroke-width="19"/>
-<path d="M 515 0 H 563 Q 583 0 583 20 V 80" stroke="url(#shared)" stroke-width="19"/>
-<path d="M 525 44 V 150" stroke="url(#purple)" stroke-width="19"/>
-<path d="M 473 0 Q 489 -2 489 14 V 100" stroke="url(#shared)" stroke-width="19"/>
-<path d="M 383 -58 Q 395 -66 395 -48 V 30 H 435 Q 455 30 451 52 L 433 100" stroke="url(#shared)" stroke-width="19"/>
-<path d="M 283 0 H 331 Q 351 0 351 20 V 100" stroke="url(#shared)" stroke-width="19"/>
-<path d="M 293 44 V 150" stroke="url(#purple)" stroke-width="19"/>
-<path d="M 237 0 Q 253 -2 253 14 V 100" stroke="url(#shared)" stroke-width="19"/>
-<path d="M 159 0 H 201 Q 221 0 221 20 V 100" stroke="url(#shared)" stroke-width="19"/>
-<path d="M 126.2 -27.7 C 122.6 -24.1 122.1 -19.6 124.5 -10.7 C 128.6 3.6 135.7 14.3 136 32.1 C 136 46.4 128.6 57.1 117.9 61.6 C 113.1 63 109.5 62.5 108.3 59.8" stroke="url(#purple)" stroke-width="19"/>
-<path d="M 22.1 13.4 C 27.4 19.6 32.1 25 36.9 30.4 C 44 35.7 58.3 37.5 65.5 40.2 C 72.6 43.8 73.8 51.8 73.6 60.7 C 72.6 75 66.7 85.7 63.6 94.6 Q 62.6 98.2 65.5 100" stroke="url(#orange)" stroke-width="19"/>
-<path d="M 0 -30.4 C 0 -21.4 2.4 -10.7 20.2 -4.5 C 34.5 0.9 51.2 1.8 65.5 3 C 79.8 4.5 91.7 8.9 96.4 12.5 C 106 21.4 108.3 39.3 107.9 55.4 C 107.1 73.2 109.5 87.5 115.5 94.6 C 122.6 102.7 128.6 107.1 135 106.8" stroke="url(#orange)" stroke-width="19"/>
+<path d="M60 100 C20 102 14 182 90 182 L604 182 C654 182 708 170 704 120" stroke="url(#swash)" stroke-width="9" />
+<path d="M 606 0 H 656 Q 674 0 674 18 V 100" stroke="url(#orange)" stroke-width="19"/>
+<path d="M 612 44 V 100" stroke="url(#orange)" stroke-width="19"/>
+<path d="M 584 60 V 80 Q 584 100 564 100 H 490" stroke="url(#orange)" stroke-width="19"/>
+<path d="M 516 0 H 564 Q 584 0 584 20 V 80" stroke="url(#shared)" stroke-width="19"/>
+<path d="M 526 44 V 150" stroke="url(#purple)" stroke-width="19"/>
+<path d="M 474 0 Q 490 -2 490 14 V 100" stroke="url(#shared)" stroke-width="19"/>
+<path d="M 384 -58 Q 396 -66 396 -48 V 30 H 436 Q 456 30 452 52 L 434 100" stroke="url(#shared)" stroke-width="19"/>
+<path d="M 284 0 H 332 Q 352 0 352 20 V 100" stroke="url(#shared)" stroke-width="19"/>
+<path d="M 294 44 V 150" stroke="url(#purple)" stroke-width="19"/>
+<path d="M 238 0 Q 254 -2 254 14 V 100" stroke="url(#shared)" stroke-width="19"/>
+<path d="M 160 0 H 202 Q 222 0 222 20 V 100" stroke="url(#shared)" stroke-width="19"/>
+<path d="M 136 -30.1 C 129.2 -25 127.1 -14.7 124 -5.9 C 120.8 2.9 118.3 4.4 118.3 14.7 C 118.3 23.5 118.8 32.4 120.8 41.2 C 121.9 48.5 119.8 54.4 115.6 57.8 C 112.5 59.6 109.4 57.4 106.2 55.1" stroke="url(#purple)" stroke-width="19"/>
+<path d="M 10.4 32.4 C 12.5 39.7 25 47.1 33.3 49.3 C 43.8 51.5 50 52.2 53.1 55.1 C 58.3 60.3 57.3 70.6 57.3 79.4 C 57.3 88.2 60.8 92.6 60.4 100" stroke="url(#orange)" stroke-width="19"/>
+<path d="M 0 -36.8 C 0.4 -25 12.5 -14.7 25 -9.6 C 35.4 -5.1 50 -2.2 70.8 4.4 C 83.3 8.8 91.7 17.6 95.8 26.5 C 100 35.3 104.2 44.1 105.2 52.9 C 107.3 67.6 106.7 82.4 110.4 95.6 C 112.5 100.7 118.8 102.9 124 104.4" stroke="url(#orange)" stroke-width="19"/>
 </g>
 </svg>
